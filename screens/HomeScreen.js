@@ -1,10 +1,17 @@
+import React from 'react';
 import { View, Button, StyleSheet } from 'react-native';
 
 export default function HomeScreen({ navigation }) {
   return (
     <View style={styles.container}>
-      <Button title="Camera & Gallery" onPress={() => navigation.navigate('Camera')} />
-      <Button title="Location" onPress={() => navigation.navigate('Location')} />
+      <Button 
+        title="Go to Camera & Gallery" 
+        onPress={() => navigation.navigate('Camera')} 
+      />
+      <Button 
+        title="Go to Location" 
+        onPress={() => navigation.navigate('Location')} 
+      />
     </View>
   );
 }
